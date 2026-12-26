@@ -1,0 +1,10 @@
+{
+  "name": "Pro-Quant Sports Intelligence",
+  "short_name": "Pro-Quant",
+  "description": "국내외 7대 리그 팀 흐름 · 선수 컨디션 · 베트맨 기준점 정량 분석 대시보드",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0f1c",
+  "theme_color": "#0a0f1c",
+  "lang": "ko"
+}
